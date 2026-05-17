@@ -1,0 +1,5 @@
+Par=Fig4 Rng=Figs!A1
+Par=Fig5 Rng=Figs!A22 Rdim=1 Cdim=1
+Par=Fig6 Rng=Figs!A68 Rdim=1 Cdim=1
+Par=obj_val Rng=Figs!A81
+Par=Marg Rng=Figs!A90

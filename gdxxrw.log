@@ -1,0 +1,14 @@
+GDXXRW           33.2.0 r4f23b21 Released Dec 01, 2020 WEI x86 64bit/MS Window
+Excel version 16.0
+Input file : C:\Users\mostafa\Desktop\Dr. Muyeen\Paper 1\Case 1\SimData.xlsx
+Output file: C:\Users\mostafa\Desktop\Dr. Muyeen\Paper 1\Case 1\SimData.gdx
+Type Symbol       Dim      Sheet                Data          RowHeader     ColHeader     
+Loading sheet HData
+Reading data from Excel; Rng = A1:T98
+Reading Slice: A1:T98
+Par  HourlyData     2      HData                B2:P49        A2:A49        B1:P1         
+Loading sheet NData
+Reading data from Excel; Rng = A1:AC34
+Reading Slice: A1:AC34
+Par  NodeData       2      NData                B2:C5         A2:A5         B1:C1         
+Total time = 1125 Ms

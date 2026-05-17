@@ -1,0 +1,241 @@
+--- Job Main.gms Start 04/17/25 12:32:42 33.2.0 r4f23b21 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\GAMS\33\gmsprmNT.txt
+--- GAMS Parameters defined
+    Input C:\Users\mostafa\Desktop\Qatar\Sim\Simulation\Main.gms
+    PageSize 0
+    ScrDir C:\Users\mostafa\Desktop\Qatar\Sim\Simulation\225a\
+    SysDir C:\GAMS\33\
+    LogOption 3
+    ErrMsg 1
+    ErrorLog 99
+    IDE 1
+    LstTitleLeftAligned 1
+Licensee: Nitto Tobby, Single User License               S191223/0001AO-WIN
+          German University of Technology in Oman (GUtech)          DC14462
+          C:\Users\mostafa\Documents\GAMS\gamslice.txt
+GAMS 33.2.0   Copyright (C) 1987-2020 GAMS Development. All rights reserved
+--- Starting compilation
+--- Main.gms(24) 3 Mb
+--- call gdxxrw SimData.xlsx log=gdxxrw.log trace=3 squeeze='N' @SimData.txt
+--- Main.gms(25) 3 Mb
+--- GDXin=C:\Users\mostafa\Desktop\Qatar\Sim\Simulation\SimData.gdx
+--- Main.gms(270) 3 Mb
+--- Starting execution: elapsed 0:00:01.001
+--- Main.gms(165) 4 Mb
+--- Generating MIP model MGO
+--- Main.gms(170) 4 Mb
+---   967 rows  677 columns  2,616 non-zeroes
+---   288 discrete-columns
+--- Executing CPLEX (Solvelink=2): elapsed 0:00:01.028
+
+IBM ILOG CPLEX   33.2.0 r4f23b21 Released Dec 01, 2020 WEI x86 64bit/MS Window
+
+--- GAMS/Cplex Link licensed for continuous and discrete problems.
+--- Space for names approximately 0.03 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 0.69 Mb (peak 0.69 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 12.10.0.0 link memory 0.02 Mb (peak 0.10 Mb)
+--- Starting Cplex
+
+Version identifier: 12.10.0.0 | 2019-11-26 | 843d4de2ae
+CPXPARAM_Advance                                 0
+CPXPARAM_Threads                                 1
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0.02
+CPXPARAM_MIP_Tolerances_MIPGap                   0.029999999999999999
+Tried aggregator 2 times.
+MIP Presolve eliminated 333 rows and 96 columns.
+MIP Presolve modified 148 coefficients.
+Aggregator did 146 substitutions.
+Reduced MIP has 487 rows, 435 columns, and 1401 nonzeros.
+Reduced MIP has 188 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (2.16 ticks)
+Found incumbent of value 137.602073 after 0.00 sec. (3.06 ticks)
+Probing fixed 6 vars, tightened 100 bounds.
+Probing time = 0.00 sec. (0.49 ticks)
+Cover probing fixed 0 vars, tightened 6 bounds.
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve eliminated 37 rows and 37 columns.
+MIP Presolve modified 54 coefficients.
+Aggregator did 1 substitutions.
+Reduced MIP has 449 rows, 397 columns, and 1293 nonzeros.
+Reduced MIP has 181 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (1.05 ticks)
+Probing fixed 0 vars, tightened 1 bounds.
+Probing time = 0.00 sec. (0.37 ticks)
+Clique table members: 316.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: none, using 1 thread.
+Tried aggregator 1 time.
+LP Presolve eliminated 0 rows and 24 columns.
+Aggregator did 41 substitutions.
+Reduced LP has 408 rows, 332 columns, and 1163 nonzeros.
+Presolve time = 0.00 sec. (0.30 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =            62.719636
+Iteration:    74   Dual objective     =            95.571657
+Iteration:   140   Dual objective     =           103.167520
+Iteration:   202   Dual objective     =           103.827619
+Iteration:   264   Dual objective     =           106.515741
+Initializing dual steep norms . . .
+Root relaxation solution time = 0.00 sec. (3.72 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                          137.6021       59.1179            57.04%
+Found incumbent of value 137.602073 after 0.02 sec. (9.33 ticks)
+      0     0      106.8365   103      137.6021      106.8365      285   22.36%
+      0     0      108.4396   103      137.6021     Cuts: 137      372   21.19%
+*     0+    0                          115.8182      108.4396             6.37%
+Found incumbent of value 115.818175 after 0.03 sec. (23.42 ticks)
+      0     0      108.7460   103      115.8182      Cuts: 68      419    6.11%
+*     0+    0                          114.9435      108.7460             5.39%
+Found incumbent of value 114.943542 after 0.05 sec. (28.89 ticks)
+      0     0      108.7861   103      114.9435      Cuts: 30      453    5.36%
+      0     0      108.8427   103      114.9435      Cuts: 31      474    5.31%
+      0     0      108.9094   103      114.9435      Cuts: 21      494    5.25%
+*     0+    0                          114.7857      108.9094             5.12%
+Found incumbent of value 114.785732 after 0.06 sec. (40.84 ticks)
+Detecting symmetries...
+      0     0      108.9385   103      114.7857      Cuts: 13      515    5.09%
+*     0+    0                          114.6038      108.9385             4.94%
+Found incumbent of value 114.603835 after 0.06 sec. (45.21 ticks)
+      0     0      108.9537   103      114.6038       Cuts: 5      523    4.93%
+      0     0      108.9538   103      114.6038       Cuts: 4      525    4.93%
+      0     0      108.9563   103      114.6038       Cuts: 4      533    4.93%
+      0     0      108.9570   103      114.6038       Cuts: 7      540    4.93%
+*     0+    0                          114.4687      108.9570             4.82%
+Found incumbent of value 114.468659 after 0.13 sec. (80.65 ticks)
+Detecting symmetries...
+      0     2      108.9570   100      114.4687      108.9578      540    4.81%
+Elapsed time = 0.13 sec. (84.35 ticks, tree = 0.01 MB, solutions = 6)
+*   120+  104                          114.3442      108.9693             4.70%
+                                                  Impl Bds: 3                  
+Found incumbent of value 114.344233 after 0.23 sec. (160.35 ticks)
+    438   369      111.8376    44      114.3442      109.1745     5411    4.52%
+                                                     Cuts: 21                  
+*   760+  606                          114.3300      109.3613             4.35%
+                                                     Cuts: 13                  
+Found incumbent of value 114.329970 after 0.52 sec. (452.00 ticks)
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve modified 1 coefficients.
+Reduced MIP has 449 rows, 397 columns, and 1293 nonzeros.
+Reduced MIP has 181 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.63 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 449 rows, 397 columns, and 1293 nonzeros.
+Reduced MIP has 181 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.00 sec. (0.88 ticks)
+Represolve time = 0.02 sec. (3.39 ticks)
+Tried aggregator 1 time.
+LP Presolve eliminated 29 rows and 0 columns.
+Aggregator did 18 substitutions.
+Reduced LP has 540 rows, 379 columns, and 2339 nonzeros.
+Presolve time = 0.00 sec. (0.44 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =            62.533840
+Iteration:    74   Dual objective     =            94.608097
+Iteration:   152   Dual objective     =            97.766270
+Iteration:   219   Dual objective     =           100.333495
+Iteration:   286   Dual objective     =           107.085439
+Iteration:   351   Dual objective     =           108.681811
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =           108.958735
+    940     0      109.2104   113      114.3300      Cuts: 38    10761    4.31%
+    940     0      109.3057   113      114.3300      Cuts: 47    10810    4.31%
+    940     0      109.5321   113      114.3300      Cuts: 47    10876    4.20%
+    940     0      109.5758   113      114.3300      Cuts: 63    10925    4.16%
+    940     0      109.6158   113      114.3300      Cuts: 47    10971    4.12%
+    940     0      109.6875   113      114.3300      Cuts: 39    10996    4.06%
+    940     0      109.7260   113      114.3300      Cuts: 29    11032    4.03%
+    940     0      109.7490   113      114.3300      Cuts: 35    11065    4.01%
+    940     0      109.7843   113      114.3300      Cuts: 31    11100    3.98%
+    940     0      109.8352   113      114.3300      Cuts: 45    11138    3.93%
+    940     0      109.8419   113      114.3300       Cuts: 6    11150    3.93%
+    940     0      109.8450   113      114.3300       Cuts: 9    11156    3.92%
+    940     0      109.8474   113      114.3300    MIRcuts: 4    11161    3.92%
+    940     0      109.8485   113      114.3300       Cuts: 4    11164    3.92%
+    940     0      109.8490   113      114.3300    MIRcuts: 1    11165    3.92%
+    940     0      109.8493   113      114.3300       Cuts: 4    11170    3.92%
+*   940+    0                          114.2183      109.8493             3.83%
+Found incumbent of value 114.218322 after 1.23 sec. (996.87 ticks)
+    940     2      109.8493   116      114.2183      109.8545    11170    3.82%
+    976    31      111.9238    85      114.2183      110.3381    11952    3.40%
+*   990+   43                          114.2154      110.3381             3.39%
+Found incumbent of value 114.215418 after 1.52 sec. (1354.02 ticks)
+
+Cover cuts applied:  6
+Implied bound cuts applied:  25
+Flow cuts applied:  4
+Mixed integer rounding cuts applied:  24
+Lift and project cuts applied:  31
+Gomory fractional cuts applied:  22
+
+Root node processing (before b&c):
+  Real time             =    0.13 sec. (84.38 ticks)
+Sequential b&c:
+  Real time             =    1.58 sec. (1445.99 ticks)
+                          ------------
+Total (root+branch&cut) =    1.70 sec. (1530.37 ticks)
+
+--- MIP status (102): integer optimal, tolerance.
+--- Cplex Time: 1.70sec (det. 1530.37 ticks)
+
+--- Fixing integer variables and solving final LP...
+
+Version identifier: 12.10.0.0 | 2019-11-26 | 843d4de2ae
+CPXPARAM_Advance                                 2
+CPXPARAM_Threads                                 1
+CPXPARAM_MIP_Display                             4
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0.02
+CPXPARAM_MIP_Tolerances_MIPGap                   0.029999999999999999
+Tried aggregator 1 time.
+LP Presolve eliminated 789 rows and 501 columns.
+Aggregator did 102 substitutions.
+Reduced LP has 75 rows, 74 columns, and 178 nonzeros.
+Presolve time = 0.00 sec. (0.60 ticks)
+Initializing dual steep norms . . .
+
+Iteration log . . .
+Iteration:     1   Dual objective     =            95.388822
+
+--- Fixed MIP status (1): optimal.
+--- Cplex Time: 0.00sec (det. 1.12 ticks)
+
+
+Solution satisfies tolerances
+MIP Solution:          114.215418    (14336 iterations, 1147 nodes)
+Final Solve:           114.215418    (43 iterations)
+
+Best possible:         110.963420
+Absolute gap:            3.251997
+Relative gap:            0.028472
+
+--- Reading solution for model MGO
+--- Executing after solve: elapsed 0:00:02.819
+--- Main.gms(261) 4 Mb
+--- GDX File (execute_unload) C:\Users\mostafa\Desktop\Qatar\Sim\Simulation\Results.gdx
+--- Main.gms(268) 4 Mb
+
+GDXXRW           33.2.0 r4f23b21 Released Dec 01, 2020 WEI x86 64bit/MS Window
+Input file : C:\Users\mostafa\Desktop\Qatar\Si
+Input file : C:\Users\mostafa\Desktop\Qatar\Sim\Simulation\Results.gdx
+Output file: C:\Users\mostafa\Desktop\Qatar\Sim\Simulation\Results.xlsx
+Total time = 1547 Ms
+*** Status: Normal completion
+--- Job Main.gms Stop 04/17/25 12:32:46 elapsed 0:00:04.424

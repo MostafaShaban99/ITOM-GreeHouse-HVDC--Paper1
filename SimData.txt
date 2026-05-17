@@ -1,0 +1,2 @@
+Par=HourlyData Rng=HData!A1:P49 Cdim=1 Rdim=1
+Par=NodeData Rng=NData!A1:C5 Cdim=1 Rdim=1
